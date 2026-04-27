@@ -68,35 +68,36 @@ arr.forEach(residence => {
 })
 
 
+let cardContainer = document.querySelector(".cardContainer")
 
 const cards = [
 
     {
-        img: "imgs/Group 15.png",
-        profile: "imgs/Mask group (1).png",
+        img: "imgs/g15.png",
+        profile: "imgs/p1.png",
         name: "Sarah Nguyen",
         location: "San Francisco",
-        star: "imgs/Star 1.svg",
+        star: "imgs/star.svg",
         numb: 5.0,
         info: "Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.",
 
     },
     {
-        img: "imgs/Group 15 (1).png",
-        profile: "imgs/Mask group.svg",
+        img: "imgs/g16.png",
+        profile: "imgs/c2.svg",
         name: "Emily Johnson",
         location: "Los Angeles",
-        star: "imgs/Star 1.svg",
+        star: "imgs/star.svg",
         numb: 5.0,
         info: "Dwello made my dream of owning a home a reality! Their team provided exceptional support and guided me through every step of the process. I couldn't be happier with my new home!"
 
     },
     {
-        img: "imgs/Mask group (2).png",
-        profile: "imgs/image (39) 1.svg",
+        img: "imgs/g17.png",
+        profile: "imgs/f3.svg",
         name: "Michael Rodriguez",
         location: "San Diego",
-        star: "imgs/Star 1.svg",
+        star: "imgs/star.svg",
         numb: 4.5,
         info: "I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!",
 
@@ -113,6 +114,17 @@ obj.forEach(item => {
     </div>`
 })
 
+
+cards.forEach(item=>{
+
+cardContainer.innerHTML += `<div class="CardBox">
+<img class="MImg" src=${item.img}>
+<div class="profile">
+   <div><img src=${item.profile}><div class="titles"><p>${item.name}</p><p>${item.location}</p></div></div><div class="bgstar"><img src=${item.star}> <p>${item.numb}</p></div>
+</div>
+<p>${item.info}</p>
+</div>`
+})
 
 
 

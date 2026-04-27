@@ -332,6 +332,78 @@ header button {
        gap:4px;
 }
 
+.peopleSay{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    width: 98vw;
+    padding-inline: 104px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+}
+.peopleSay h4{
+    width: 452px;
+    text-align: center;
+}
+.cardContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.MImg{
+   border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    width: 100%;  
+}
+.CardBox{
+    width: 382px;
+    border-radius: 12px;
+    background-color:#DDC7BB ;
+}
+
+.profile{
+    display: flex;
+    margin-top: 28px;
+    align-items: center;
+    justify-content: space-between;
+}
+.profile div{
+    display: flex;
+    align-items: center;
+    
+}
+
+
+@media screen and (max-width: 768px) {
+   
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+    }
+    .hero{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .service{
+        flex-direction: column;
+        gap:12px;
+    }
+    .content{
+        flex-direction: column;
+            gap: 20px;
+    }
+    .whyUs{
+        padding: 20px;
+    }
+    .residences{
+        padding: 20px;
+    }   
+
+}
 
 
 
